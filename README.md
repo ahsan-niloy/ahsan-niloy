@@ -1,65 +1,24 @@
-<h1 align="center">Hi 👋, I'm Ahsan</h1>
-<h3 align="center">A passionate frontend developer from Kamloops, BC, Canada</h3>
+# Hi, I'm Ahsan
 
-- 🔭 I’m currently working on [My Portfolio](https://ahsanniloy.com/)
+I'm a software developer in Kamloops, BC, finishing a Bachelor of Computing Science at Thompson Rivers University in spring 2027. I work mostly on backend, full-stack and cloud projects.
 
-- 🌱 I’m currently learning **MERN**
+**Looking for:** new-grad and junior software developer roles in Canada, starting May 2027.
 
-- 💬 Ask me about **react or firebase**
+## What I'm working on
 
-- 📫 How to reach me **niloy.ahsan02@gmail.com**
+- **[PackPass](https://github.com/ahsan-niloy/packpass-cloud):** a campus ticketing app I'm rebuilding in TypeScript with React, Express and PostgreSQL. The [first version](https://github.com/ahsan-niloy/packpass) is in PHP and MySQL, and its test sends 200 buyers at 10 seats to prove no seat is sold twice.
+- **Dermixa:** the FastAPI and PostgreSQL backend for a skin-health research project at TRU. The code is private, but there's a [case study](https://ahsanniloy.com/projects/dermixa) on my site.
 
-- 📄 Know about my experiences [https://ahsanniloy.com/Ahsan-Resume.pdf](https://ahsanniloy.com/Ahsan-Resume.pdf)
+## Other projects
 
-- ⚡ Fun fact **I was a youtuber back in my country with 400K SUBS**
+- **[Aura Digital Bank](https://github.com/ahsan-niloy/Cloud-Computing-University-Project):** AWS infrastructure for a mock bank, built with Terraform and deployed through GitHub Actions.
+- **[SiteGuardian](https://github.com/ahsan-niloy/SiteGuardian-Acres-Project):** live fire, gas and panic alerts for construction sites, with JavaScript and Firebase.
+- **[SkinSense Pro](https://github.com/ahsan-niloy/SkinSensePro):** an Android app in Java that scans a cosmetic product and checks its ingredients.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@ahsan_habib_1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@ahsan_habib_1" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ahsan-habib-niloy-74429929a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahsan-habib-niloy-74429929a" height="30" width="40" /></a>
-<a href="https://instagram.com/ahsaan.official" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ahsaan.official" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/ahsan official" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ahsan official" height="30" width="40" /></a>
-</p>
+## Tools I use
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <!-- Programming Languages -->
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
+Python, TypeScript, Java, PHP, SQL, React, FastAPI, Express, PostgreSQL, MySQL, Docker, AWS, Terraform, GitHub Actions
 
-  <!-- Frontend Development -->
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
+## Contact
 
-  <!-- Backend and Databases -->
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-
-  <!-- UI/UX Design -->
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  </a>
-</p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ahsan201&show_icons=true&locale=en&layout=compact" alt="ahsan201" /></p>
+[ahsanniloy.com](https://ahsanniloy.com) | [LinkedIn](https://www.linkedin.com/in/ahsan-niloy) | niloy.ahsan02@gmail.com
